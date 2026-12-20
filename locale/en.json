@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Shiguang Result",
+    "description": "Tool result ledger: one line per tool return (tool, chars, empty/error/long) for weekly review; does not alter results."
+  }
+}

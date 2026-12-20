@@ -1,0 +1,48 @@
+{
+  "name": "dsh-shiguang-result",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.0-rc.1 <0.4.0-0"
+  },
+  "description": "工具结果观测：每次工具返回记一行（工具名、字数、空/错/超长），供周检报数；不改结果本身。",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "author": "DD",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "tools",
+    "result",
+    "observability"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/feiyuwsg/dsh-shiguang-result.git"
+  },
+  "homepage": "https://github.com/feiyuwsg/dsh-shiguang-result",
+  "bugs": {
+    "url": "https://github.com/feiyuwsg/dsh-shiguang-result/issues"
+  }
+}
